@@ -1,0 +1,399 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card{
+    width: 1,920px;
+    height: 103.75px;
+    background-color: whitesmoke;
+@media(max-width: 1024px){
+    width: 1000px;
+}
+}
+
+.card h2{
+    position: relative;
+    top: 28px;
+    font-size: 27px;
+    left: 100px;
+}
+.card-1 button{
+    width: 152.86px;
+    height: 47.75px;
+    border-radius: 46px;
+border: none;
+background-color: #1400FF;
+color: white;
+margin-left: 100px;
+}
+
+.card-1 a{
+    text-decoration: none;
+    color: black;
+@media(max-width: 1024px){
+}
+}
+
+.card-1{
+    display: flex;
+    margin-left: 1000px;
+ gap: 30px;
+
+}
+
+section{
+    background-image: url(./image.png);
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 1200px;
+    background-size: cover;
+    border-radius: 20px;
+    margin-left: 250px;
+    margin-top: 100px;
+    @media(max-width: 1024px){
+    width: 800px;
+    margin-left: 100px;
+}
+}
+
+section h1{
+    color: white;
+    font-size: 90px;
+    position: relative;
+    top: 80px;
+    left: 430px;
+    @media(max-width: 1024px){
+        margin-left: -140px;
+    }
+}
+
+.card-2 h1{
+    margin-left: 260px;
+    margin-top: 100px;
+}
+
+.card-2 p{
+    margin-left: 260px;
+    margin-top: 20px;
+    font-size: 20px;
+    @media(max-width: 1024px){
+width: 500px;
+    }
+}
+
+.card-2 img{
+    margin-left: 800px;
+    position: relative;
+top: -500px;
+    @media(max-width: 1024px){
+margin-top: 600px;
+margin-left: 90px;
+
+    }
+
+}
+
+.card-2 h4{
+    margin-left: 260px;
+    margin-top: 20px;
+}
+
+.card-2 h5{
+    margin-left: 500px;
+    margin-top: -90px;
+}
+
+.card-3{
+    width: 1,920px;
+    height: 738px;
+background-color: #000000C4;
+margin-top: -300px;
+@media(max-width: 1024px){
+    width: 1000px;
+height: 1,194px;
+
+}
+}
+
+.btn{
+    width: 168px;
+    height: 292px;
+background-color: #FFFFFF21;
+margin-left: 900px;
+border-radius: 23px;
+position: relative;
+top: -630px;
+
+
+
+}
+
+.btn-1{
+    width: 168px;
+    height: 232px;
+background-color: #FFFFFF21;
+margin-left: 900px;
+border-radius: 23px;
+margin-top: -580px;
+}
+
+.card-3 h1{
+    color: white;
+    margin-left: 960px;
+    margin-top: -550px;
+    font-size: 40px;
+}
+
+.card-3 p{
+    margin-left: 960px;
+    color: white;
+    margin-top: 20px;
+   font-size: 20px;
+}
+
+.card-3 h2{
+    margin-left: 960px;
+color: white;
+font-size: 45px;
+margin-top: 150px;
+}
+
+.card-3 h5{
+    margin-left: 960px;
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.card-4{
+    display: flex;
+    margin-left: 100px;
+    gap: 300px;
+    margin-top: 20px;
+    font-size: 20px;
+     @media(max-width: 1024px){
+       width: 500px;
+       display: block;
+       margin-left: 230px;
+       margin-top: 40px;
+    }
+}
+.card-4 h1{
+
+    color: black;
+     @media(max-width: 1024px){
+     width: 500px;
+    }
+}
+
+.card-4 p{
+  @media(max-width: 1024px){
+       
+    }
+}
+
+.card-5{
+    margin-left: 100px;
+    margin-top: 300px;
+
+}
+
+.img{
+    margin-left: 230px;
+    margin-top: -230px;
+}
+
+.card-6 button{
+    width: 40.72px;
+    height: 25.89px;
+border-radius: 26px;
+background-color: #E1C03F;
+border: none;
+position: relative;
+top: -375px;
+left: 10px;
+       @media(max-width: 1024px){
+  
+     position: relative;
+     left: -560px;
+     top: 5px;
+    }
+}
+
+.card-6 img{
+    margin-left: 800px;
+    position: relative;
+   top: -370px;
+         @media(max-width: 1024px){
+    width: 100px;
+     position: relative;
+     left: -570px;
+     top: 10px;
+    }
+}
+
+.card-6 h3{
+    margin-left: 800px;
+    position: relative;
+    top: -360px;
+       @media(max-width: 1024px){
+     width: 500px;
+        position: relative;
+     left: -570px;
+     top: 10px;
+    }
+}
+.card-6 h4{
+    margin-left: 800px;
+    position: relative;
+    top: -360px;
+       @media(max-width: 1024px){
+     width: 500px;
+     position: relative;
+     left: -570px;
+     top: 20px;
+    }
+}
+
+.card-6 p{
+    margin-left: 800px;
+    font-size: 20px;
+    position: relative;
+    top: -320px;
+           @media(max-width: 1024px){
+     width: 500px;
+     position: relative;
+     left: -570px;
+     top: 60px;
+    }
+}
+
+.btn-2 img{
+    margin-left: 1430px;
+    position: relative;
+top: -490px;
+
+}
+
+.container{
+    width: 1500px;
+    height: 900px;
+    border-radius: 50px;
+    background-color: #1400FF;
+margin-left: 100px;
+@media(max-width: 1024px){
+    width: 750px;
+
+}
+
+}
+
+.container h1{
+    position: relative;
+    top: 100px;
+    left: 150px;
+    font-size: 60px;
+    color: white;
+}
+
+.container button{
+    width: 545px;
+    height: 50px;
+    border-radius: 1px;
+background: none;
+border-color: white;
+position: relative;
+top: 170px;
+left: 150px;
+color: wheat;
+border-style: double;
+}
+
+.btn-3 button{
+    width: 545px;
+    height: 50px;
+    border-radius: 1px;
+background: none;
+border-color: white;
+position: relative;
+top: 190px;
+
+color: wheat;
+border-style: double;
+}
+
+.btn-4 button{
+    width: 545px;
+    height: 50px;
+    border-radius: 1px;
+background: none;
+border-color: white;
+position: relative;
+top: 210px;
+color: wheat;
+border-style: double;
+}
+
+.btn-5 button{
+    width: 545px;
+    height: 50px;
+    border-radius: 1px;
+background-color: white;
+position: relative;
+top: 230px;
+border: none;
+color: #1400FF;
+}
+
+.container p{
+    margin-left: 160px;
+    position: relative;
+    top: 120px;
+    color: white;
+    font-size: 20px;
+      @media(max-width: 1024px){
+        margin-left: 730px;
+    }
+}
+
+.container-1{
+position: relative;
+top: -180px;
+left: 260px;
+display: flex;
+gap: 120px;
+color: white;
+
+}
+
+.container-1 h3{
+    margin-left: 40px;
+    margin-top: -40px;
+}
+
+.container-1 h4{
+    margin-top: 5px;
+    margin-left: 40px;
+}
+
+.img-1{
+    position: relative;
+    top: -650px;
+    left: -40px;
+    @media(max-width: 1024px){
+        margin-top: 880px;
+        margin-left: -700px;
+    }
+}
+.texts{
+    width: 1,806px;
+    height: 640px;
+background-color: #000312;
+border-radius: 50px;
+}
+
+
+
